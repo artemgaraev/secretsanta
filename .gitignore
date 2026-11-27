@@ -1,0 +1,15 @@
+# Secrets and participant data
+.env
+.env.*
+!.env.example
+/data/
+
+# Local Python files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
